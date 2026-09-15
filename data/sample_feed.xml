@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+<channel>
+<title>Sklep Przykladowy</title>
+<link>https://sklep.example.com</link>
+<description>Przykladowy feed z bledami do audytu</description>
+<item>
+  <g:id>SKU001</g:id>
+  <g:title>Samsung Galaxy S24 128GB Smartfon czarny</g:title>
+  <g:description>Flagowy smartfon Samsung z ekranem AMOLED, aparatem 50 Mpix i szybkim ladowaniem.</g:description>
+  <g:price>3499.00 PLN</g:price>
+  <g:gtin>8806095299747</g:gtin>
+  <g:brand>Samsung</g:brand>
+  <g:condition>new</g:condition>
+  <g:availability>in_stock</g:availability>
+  <g:image_link>https://sklep.example.com/img/s24.jpg</g:image_link>
+  <g:google_product_category>267</g:google_product_category>
+  <g:link>https://sklep.example.com/p/s24</g:link>
+</item>
+<item>
+  <g:id>SKU002</g:id>
+  <g:title>Sony</g:title>
+  <g:description>Sluchawki.</g:description>
+  <g:price>0.00 PLN</g:price>
+  <g:gtin>1234567890123</g:gtin>
+  <g:condition>brand new</g:condition>
+  <g:availability>dostepny</g:availability>
+  <g:image_link>sklep.example.com/img/wh1000.jpg</g:image_link>
+  <g:link>https://sklep.example.com/p/wh1000</g:link>
+</item>
+<item>
+  <g:id>SKU003</g:id>
+  <g:title>Buty sportowe meskie do biegania rozmiar 43 amortyzacja lekkie oddychajace wygodne na co dzien trening siłownia jogging spacer premium jakosc wytrzymale trwale ekstra dodatkowo bardzo dlugi tytul przekraczajacy limit stu piecdziesieciu znakow google</g:title>
+  <g:description>Lekkie buty do biegania z amortyzacja, oddychajaca cholewka i trwala podeszwa.</g:description>
+  <g:price>249.99 PLN</g:price>
+  <g:brand>Nike</g:brand>
+  <g:condition>new</g:condition>
+  <g:availability>InStock</g:availability>
+  <g:image_link>https://sklep.example.com/img/buty.jpg</g:image_link>
+  <g:google_product_category>Odziez i akcesoria &gt; Obuwie</g:google_product_category>
+  <g:link>https://sklep.example.com/p/buty</g:link>
+</item>
+<item>
+  <g:id>SKU004</g:id>
+  <g:title>Ekspres cisnieniowy do kawy Philips LatteGo 3200</g:title>
+  <g:description>Automatyczny ekspres z mlynkiem, spienianiem mleka LatteGo i ekranem dotykowym.</g:description>
+  <g:price>2199.00 PLN</g:price>
+  <g:gtin>0000000000000</g:gtin>
+  <g:brand>Philips</g:brand>
+  <g:condition>new</g:condition>
+  <g:availability>in_stock</g:availability>
+  <g:image_link>https://sklep.example.com/img/ekspres.jpg</g:image_link>
+  <g:google_product_category>730</g:google_product_category>
+  <g:link>https://sklep.example.com/p/ekspres</g:link>
+</item>
+<item>
+  <g:id>SKU005</g:id>
+  <g:title>Laptop Dell Inspiron 15 i5 16GB 512GB SSD</g:title>
+  <g:description>Wydajny laptop do pracy i nauki, procesor Intel i5, 16GB RAM, dysk SSD 512GB.</g:description>
+  <g:price>2899.00 PLN</g:price>
+  <g:gtin>5901234123457</g:gtin>
+  <g:brand>Dell</g:brand>
+  <g:condition>uzywany</g:condition>
+  <g:availability>preorder</g:availability>
+  <g:image_link>https://sklep.example.com/img/dell.jpg</g:image_link>
+  <g:google_product_category>328</g:google_product_category>
+  <g:link>https://sklep.example.com/p/dell</g:link>
+</item>
+<item>
+  <g:id>SKU006</g:id>
+  <g:title>Glosnik JBL Charge 5 bluetooth wodoodporny</g:title>
+  <g:description>Przenosny glosnik z mocnym basem, wodoodpornoscia IP67 i dlugim czasem pracy.</g:description>
+  <g:price>599.00 PLN</g:price>
+  <g:brand>JBL</g:brand>
+  <g:condition>new</g:condition>
+  <g:availability>out_of_stock</g:availability>
+  <g:image_link>https://sklep.example.com/img/jbl.jpg</g:image_link>
+  <g:google_product_category>223</g:google_product_category>
+  <g:link>https://sklep.example.com/p/jbl</g:link>
+</item>
+<item>
+  <g:id>SKU007</g:id>
+  <g:title>Myszka bezprzewodowa Logitech MX Master 3S</g:title>
+  <g:description>Ergonomiczna myszka dla profesjonalistow z precyzyjnym sensorem i cichymi klawiszami.</g:description>
+  <g:price>widelki</g:price>
+  <g:gtin>097855172242</g:gtin>
+  <g:brand>Logitech</g:brand>
+  <g:condition>new</g:condition>
+  <g:availability>in_stock</g:availability>
+  <g:image_link>https://sklep.example.com/img/mx3s.jpg</g:image_link>
+  <g:google_product_category>139</g:google_product_category>
+  <g:link>https://sklep.example.com/p/mx3s</g:link>
+</item>
+<item>
+  <g:id>SKU008</g:id>
+  <g:title>Czajnik elektryczny Bosch 1.7L stalowy</g:title>
+  <g:description>Szybki czajnik ze stali nierdzewnej, pojemnosc 1.7L, wskaznik poziomu wody.</g:description>
+  <g:price>179.00 PLN</g:price>
+  <g:gtin>4242002812345</g:gtin>
+  <g:brand>Bosch</g:brand>
+  <g:condition>new</g:condition>
+  <g:availability>na zamowienie</g:availability>
+  <g:image_link>https://sklep.example.com/img/czajnik.jpg</g:image_link>
+  <g:google_product_category>680</g:google_product_category>
+  <g:link>https://sklep.example.com/p/czajnik</g:link>
+</item>
+<item>
+  <g:id>SKU009</g:id>
+  <g:title>Koszulka</g:title>
+  <g:description>Bawelniana koszulka meska, krotki rekaw, dostepna w kilku kolorach i rozmiarach.</g:description>
+  <g:price>49.00 PLN</g:price>
+  <g:condition>new</g:condition>
+  <g:availability>in_stock</g:availability>
+  <g:image_link>https://sklep.example.com/img/koszulka.jpg</g:image_link>
+  <g:google_product_category>212</g:google_product_category>
+  <g:link>https://sklep.example.com/p/koszulka</g:link>
+</item>
+<item>
+  <g:id>SKU010</g:id>
+  <g:title>Aparat Canon EOS R50 body bezlusterkowiec</g:title>
+  <g:description>Kompaktowy bezlusterkowiec 24 Mpix, nagrywanie 4K, idealny dla tworcow.</g:description>
+  <g:price>3999.00 PLN</g:price>
+  <g:gtin>4549292123456</g:gtin>
+  <g:brand>Canon</g:brand>
+  <g:condition>refurb</g:condition>
+  <g:availability>in_stock</g:availability>
+  <g:image_link></g:image_link>
+  <g:google_product_category>type-elektronika</g:google_product_category>
+  <g:link>https://sklep.example.com/p/canon</g:link>
+</item>
+<item>
+  <g:id>SKU011</g:id>
+  <g:title>Telewizor LG OLED 55 cali 4K smart</g:title>
+  <g:description>Telewizor OLED z doskonala czernia, HDR i systemem webOS.</g:description>
+  <g:price>3299.00</g:price>
+  <g:gtin>8806091234560</g:gtin>
+  <g:brand>LG</g:brand>
+  <g:condition>new</g:condition>
+  <g:availability>in_stock</g:availability>
+  <g:image_link>https://sklep.example.com/img/lgtv.jpg</g:image_link>
+  <g:google_product_category>404</g:google_product_category>
+  <g:link>ftp://sklep.example.com/p/lgtv</g:link>
+</item>
+<item>
+  <g:id>SKU012</g:id>
+  <g:title>Adidas Ultraboost buty do biegania damskie</g:title>
+  <g:description>Krotki.</g:description>
+  <g:price>649.00 PLN</g:price>
+  <g:gtin>4066751234567</g:gtin>
+  <g:brand>Adidas</g:brand>
+  <g:condition>new</g:condition>
+  <g:availability>in_stock</g:availability>
+  <g:image_link>https://sklep.example.com/img/ultraboost.jpg</g:image_link>
+  <g:google_product_category>187</g:google_product_category>
+  <g:link>https://sklep.example.com/p/ultraboost</g:link>
+</item>
+<item>
+  <g:title>Xiaomi Redmi Note 13 telefon 256GB niebieski</g:title>
+  <g:description>Smartfon z duzym ekranem, potrojnym aparatem i bateria 5000 mAh.</g:description>
+  <g:price>999.00 PLN</g:price>
+  <g:gtin>6941812345678</g:gtin>
+  <g:brand>Xiaomi</g:brand>
+  <g:condition>new</g:condition>
+  <g:availability>in_stock</g:availability>
+  <g:image_link>https://sklep.example.com/img/redmi.jpg</g:image_link>
+  <g:google_product_category>267</g:google_product_category>
+  <g:link>https://sklep.example.com/p/redmi</g:link>
+</item>
+<item>
+  <g:id>SKU014</g:id>
+  <g:title>Klawiatura mechaniczna gamingowa RGB</g:title>
+  <g:description>Mechaniczna klawiatura z podswietleniem RGB, przelaczniki red, solidna konstrukcja.</g:description>
+  <g:price>329.00 PLN</g:price>
+  <g:gtin>5901234000010</g:gtin>
+  <g:condition>new</g:condition>
+  <g:availability>Available</g:availability>
+  <g:image_link>https://sklep.example.com/img/klawiatura.jpg</g:image_link>
+  <g:google_product_category>136</g:google_product_category>
+  <g:link>https://sklep.example.com/p/klawiatura</g:link>
+</item>
+</channel>
+</rss>

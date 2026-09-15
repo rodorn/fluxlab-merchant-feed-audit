@@ -1,0 +1,4 @@
+id,title,description,price,gtin,brand,condition,availability,image_link,google_product_category,link
+CSV01,Sluchawki Sony WH-1000XM5 bezprzewodowe,Sluchawki nauszne z redukcja szumow ANC i dlugim czasem pracy na baterii.,1499.00 PLN,4548736132009,Sony,new,in stock,https://sklep.example.com/img/xm5.jpg,223,https://sklep.example.com/p/xm5
+CSV02,Etui,Silikonowe etui ochronne do telefonu w kilku kolorach do wyboru.,29.00 PLN,,,new,dostepny,https://sklep.example.com/img/etui.jpg,,https://sklep.example.com/p/etui
+CSV03,Apple iPhone 15 128GB czarny smartfon,Smartfon Apple z chipem A16 Bionic aparatem 48 Mpix i portem USB-C.,4299 PLN,1111111111116,,new,yes,https://sklep.example.com/img/iphone.jpg,267,https://sklep.example.com/p/iphone
