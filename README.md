@@ -90,4 +90,4 @@ Reguly odzwierciedlaja najczestsze przyczyny odrzucen, nie zastepuja pelnej spec
 
 ---
 
-Zbudowane przez FluxLab, https://fluxlab.pl. Automatyzacja procesow i wdrozenia AI dla malych firm.
+Wersja online: https://fluxlab.pl/audyt-sklepu. Zbudowane przez FluxLab, https://fluxlab.pl. Automatyzacja procesow i wdrozenia AI dla malych firm.
